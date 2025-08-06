@@ -35,4 +35,4 @@ Building responsive and accessible interfaces
 
 🚀 Live Preview
 👉 Click here to play Piano
-https://github.com/yourusername/piano
+https://adeife25.github.io/piano/
